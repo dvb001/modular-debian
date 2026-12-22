@@ -55,6 +55,7 @@ step_partition_install() {
 
     apt-get update
     apt-get install -y grub-pc-bin grub2-common rsync
+    apt --fix-broken install
 
     MNT_DIR="/mnt/debian-target-part"
     mkdir -p "$MNT_DIR"
