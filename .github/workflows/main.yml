@@ -35,8 +35,8 @@ jobs:
       options: --privileged        # 开启特权模式，赋予容器类似宿主机的内核操作权限
     env:
       # 将 GitHub Actions 的输入赋值给自定义环境变量
-      GUI_DESKTOPS: ${{ inputs.gui_desktops }}
-      TARGET_VERSION: ${{ inputs.target_version }} # 如果你还有其他输入
+      GUI_DESKTOPS: ${{ inputs.gui_desktops || 'mate xfce' }}
+      TARGET_VERSION: ${{ inputs.target_version || 'bookworm' }}
           
     steps:
       # 步骤 1：检出仓库代码
