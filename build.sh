@@ -363,7 +363,7 @@ step_dev() {
         export DEBIAN_FRONTEND=noninteractive
         apt-get update && \
         apt-get install -y --no-install-recommends \
-            file libncurses-dev \
+            file libncurses-dev rsync \
             build-essential git curl wget vim htop cmake pkg-config \
             $HEADERS_PKG unzip gawk gpg \
             python3 python3-pip python3-venv golang rustc cargo || true
